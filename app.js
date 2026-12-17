@@ -62,10 +62,23 @@ function bindEvents() {
   $('#nextPage').addEventListener('click', () => changePage(currentPage + 1));
   $('#methodButton').addEventListener('click', () => $('#method').scrollIntoView({ behavior: 'smooth' }));
   $('#closeDialog').addEventListener('click', () => $('#recordDialog').close());
-  document.querySelectorAll('.nav-link').forEach((link) => link.addEventListener('click', () => {
-    document.querySelectorAll('.nav-link').forEach((item) => item.classList.remove('active'));
-    link.classList.add('active');
-  }));
+  const navLinks = [...document.querySelectorAll('.nav-link')];
+  const navSections = navLinks.map((link) => document.querySelector(link.hash)).filter(Boolean);
+  const updateActiveNav = () => {
+    const marker = window.innerHeight * 0.3;
+    const currentSection = navSections
+      .filter((section) => section.getBoundingClientRect().top <= marker)
+      .pop();
+    navLinks.forEach((link) => {
+      const active = Boolean(currentSection && link.hash === `#${currentSection.id}`);
+      link.classList.toggle('active', active);
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  };
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+  window.addEventListener('resize', updateActiveNav);
+  updateActiveNav();
   document.querySelectorAll('.period-row').forEach((row) => row.addEventListener('click', () => {
     $('#periodFilter').value = row.dataset.period;
     applyFilters();

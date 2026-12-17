@@ -144,6 +144,9 @@ h1 em, .method-heading h2 em { color: #f1a08a; font-weight: 400; }
 .findings-heading h2 { margin: 0; font-family: Georgia, serif; font-size: clamp(42px, 5vw, 62px); font-weight: 500; letter-spacing: -.035em; }
 .findings-heading > p:last-child { max-width: 700px; margin: 20px 0 0; font-size: 14px; line-height: 1.8; }
 .finding-block { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: start; gap: 5vw; padding: 48px 0; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
+.finding-block#contexts { grid-template-columns: 1fr; }
+.finding-block#contexts .finding-copy { order: 0; max-width: 900px; }
+.finding-block#contexts > .context-figures { order: 1; grid-template-columns: 1fr; }
 .finding-copy { min-width: 0; }
 .finding-copy > .eyebrow { margin-bottom: 12px; }
 .finding-copy h3, .analysis-subheading h3 { margin: 0 0 18px; font-family: Georgia, serif; font-size: clamp(27px, 3vw, 36px); font-weight: 500; line-height: 1.15; }
@@ -229,6 +232,8 @@ footer p { font-family: "DM Mono", monospace; font-size: 9px; text-transform: up
   .finding-block.reverse .finding-copy, .finding-block.reverse > .analysis-figure, .finding-block.reverse > .context-figures { order: initial; }
   .finding-copy { max-width: 760px; }
   .analysis-figure { max-width: 760px; }
+  .wide-figure > a { max-width: 100%; overflow-x: auto; }
+  .wide-figure img { width: 100%; min-width: 760px; max-width: none; }
   .media-archive-section { grid-template-columns: 1fr; gap: 24px; padding-left: 7vw; padding-right: 7vw; }
 }
 

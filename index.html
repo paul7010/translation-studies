@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#191815" />
+  <title>The Language of Malayalam Film Titles: A Digital Text Analysis (2015–2025)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#overview" aria-label="DHCI title study home">
+      <span class="brand-mark">DH</span>
+      <span>Digital Humanities<br><strong>Corpus Initiative</strong></span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a class="nav-link active" href="#background">Background</a>
+      <a class="nav-link" href="#objectives">Objectives</a>
+      <a class="nav-link" href="#question">Question</a>
+      <a class="nav-link" href="#method">Method</a>
+      <a class="nav-link" href="#findings">Findings</a>
+      <a class="nav-link" href="#corpus">Corpus</a>
+      <a class="nav-link" href="#tools">Tools</a>
+      <a class="nav-link" href="#credits">Credits</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital text analysis · 2015–2025</p>
+        <h1>The Language of Malayalam Film Titles: <em>A Digital Text Analysis (2015–2025)</em></h1>
+        <p class="dek">A study of 60 selected Malayalam film titles in English letters and English translation, exploring their language, patterns and cultural meaning.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#corpus">Explore the corpus <span>→</span></a>
+          <button class="button ghost" id="methodButton">Read the method</button>
+        </div>
+      </div>
+      <div class="hero-cover">
+        <img src="./cover_photo.png" alt="Cover image for The Language of Malayalam Film Titles: A Digital Text Analysis">
+        <span class="cover-caption">Malayalam cinema · 2015–2025</span>
+      </div>
+    </section>
+
+    <section class="project-overview">
+      <p class="eyebrow">Project overview</p>
+      <p>The title is an audience's first encounter with a film. More than a name, it is a linguistic and cultural expression of identities, relationships, emotions and social meanings. Yet film titles are rarely studied as cultural texts in their own right. This project is a digital text analysis of 60 selected Malayalam film titles released between 2015 and 2025, both in English letters and in English translation. With Voyant Tools as its main Digital Humanities tool, it focuses on recurring words, linguistic patterns and themes across three periods: 2015–2018, 2019–2022 and 2023–2025. Through a combination of digital text analysis and Film Studies, the project offers a closer understanding of what these titles reveal about the cultural and social world of contemporary Malayalam cinema.</p>
+    </section>
+
+    <section class="stat-strip" aria-label="Dataset summary">
+      <div><strong>60</strong><span>Film titles</span></div>
+      <div><strong>3</strong><span>Time periods</span></div>
+      <div><strong>8</strong><span>Main themes</span></div>
+      <div><strong>1</strong><span>English gloss each</span></div>
+    </section>
+
+    <section class="insight-grid">
+      <article class="theme-panel">
+        <div class="section-heading">
+          <div><p class="eyebrow">Distribution</p><h2>What the titles remember</h2></div>
+          <span class="period-key">N = 60</span>
+        </div>
+        <div id="themeChart" class="theme-chart"></div>
+      </article>
+
+      <article class="period-panel">
+        <div class="section-heading">
+          <div><p class="eyebrow">Across time</p><h2>Three periods</h2></div>
+        </div>
+        <div class="period-list">
+          <button class="period-row" data-period="2015–2018"><span>2015—2018</span><strong>20</strong><i style="--fill:100%"></i></button>
+          <button class="period-row" data-period="2019–2022"><span>2019—2022</span><strong>20</strong><i style="--fill:100%"></i></button>
+          <button class="period-row" data-period="2023–2025"><span>2023—2025</span><strong>20</strong><i style="--fill:100%"></i></button>
+        </div>
+      </article>
+    </section>
+
+    <section id="background" class="study-section background-section">
+      <div class="study-heading">
+        <p class="eyebrow">01 · Context</p>
+        <h2>Research<br><em>background</em></h2>
+      </div>
+      <div class="study-copy">
+        <p>The title is an audience's first encounter with a film. Before the story begins, it can suggest a relationship, a place, an identity or a mood. Malayalam film titles also draw on everyday cultural life.</p>
+        <p><i>Ennu Ninte Moideen</i> (Yours, Moideen) reads like the closing line of a letter; <i>Varane Avashyamund</i> (Looking for a Groom) echoes a matrimonial advertisement; and <i>Kishkindha Kaandam</i> (The Kishkindha Chapter) refers to the Ramayana.</p>
+        <p>Such titles carry social and cultural meanings of their own, yet they are rarely studied as texts in their own right. This project uses Film Studies and Digital Humanities methods to examine them closely.</p>
+      </div>
+    </section>
+
+    <section id="objectives" class="study-section objectives-section">
+      <div class="study-heading">
+        <p class="eyebrow">02 · Aims</p>
+        <h2>Research<br><em>objectives</em></h2>
+      </div>
+      <div class="study-copy">
+        <p class="section-intro">This project aims to:</p>
+        <ol class="objective-list">
+          <li>Identify common words and language patterns in selected Malayalam film titles.</li>
+          <li>Examine themes such as love, family, identity, violence and politics.</li>
+          <li>Compare the titles across three periods.</li>
+          <li>Consider what is revealed, changed or lost in English translation.</li>
+          <li>Show how digital text analysis can contribute to the study of Malayalam cinema.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="question" class="question-section">
+      <p class="eyebrow">03 · Inquiry</p>
+      <h2>Research question</h2>
+      <blockquote>What common words, language patterns and themes appear in the titles of selected Malayalam films released between 2015 and 2025, and what do they tell us about the cultural and social world of Malayalam cinema today?</blockquote>
+    </section>
+
+    <section id="method" class="method-intro">
+      <p class="eyebrow">04 · Approach</p>
+      <h2>Methodology</h2>
+      <p>A curated corpus of 60 titles is examined through digital text analysis and close reading, combining Digital Humanities tools with a Film Studies perspective.</p>
+    </section>
+
+    <section id="collecting" class="detail-section">
+      <div class="detail-index">04.1</div>
+      <div class="detail-content">
+        <p class="eyebrow">Building the corpus</p>
+        <h2>Collecting the titles</h2>
+        <p>I selected 60 Malayalam film titles by hand and divided them into three periods, with 20 titles in each:</p>
+        <div class="period-cards">
+          <div><span>Period 01</span><strong>2015–2018</strong><small>20 titles</small></div>
+          <div><span>Period 02</span><strong>2019–2022</strong><small>20 titles</small></div>
+          <div><span>Period 03</span><strong>2023–2025</strong><small>20 titles</small></div>
+        </div>
+        <p>Fully English titles and titles made up only of personal names were excluded. In the final revision, five one-word titles were replaced with longer titles that allow more than one English translation.</p>
+      </div>
+    </section>
+
+    <section id="organising" class="detail-section">
+      <div class="detail-index">04.2</div>
+      <div class="detail-content">
+        <p class="eyebrow">Preparing the data</p>
+        <h2>Organising the titles</h2>
+        <p>I recorded the titles in a spreadsheet with their Malayalam script, release year, period, main theme, title type, source and a short reading note. I analysed two forms of text:</p>
+        <div class="text-forms">
+          <article><span>01 · Transliterated titles</span><p>Official film titles written in English letters, such as <i>Maheshinte Prathikaaram</i>. Spellings were standardised for consistency.</p></article>
+          <article><span>02 · English translations</span><p>Translations of the titles' meanings, such as “Mahesh's Revenge.”</p></article>
+        </div>
+        <p>Because Malayalam words can be spelt in different ways in English letters, I used one standard spelling for each word.</p>
+      </div>
+    </section>
+
+    <section id="analysing" class="detail-section">
+      <div class="detail-index">04.3</div>
+      <div class="detail-content">
+        <p class="eyebrow">Digital text analysis</p>
+        <h2>Analysing the titles</h2>
+        <p>I uploaded the two forms to Voyant Tools as separate collections, each divided into the three periods. I used four features:</p>
+        <div class="tool-grid">
+          <article><strong>Cirrus</strong><span>Word clouds</span></article>
+          <article><strong>Terms</strong><span>Word frequencies</span></article>
+          <article><strong>Trends</strong><span>Comparisons across the three periods</span></article>
+          <article><strong>Contexts</strong><span>Words in their surrounding text</span></article>
+        </div>
+        <p>I then interpreted the results through close reading from a Film Studies point of view.</p>
+      </div>
+    </section>
+
+    <section id="findings" class="findings-section">
+      <header class="findings-heading">
+        <p class="eyebrow">05 · Results</p>
+        <h2>Findings &amp; interpretation</h2>
+        <p>The visualisations show what word counts can reveal—and where close reading is needed to understand Malayalam titles in context.</p>
+      </header>
+
+      <article class="finding-block" id="official-word-cloud">
+        <div class="finding-copy">
+          <p class="eyebrow">Figure 1 · Official titles</p>
+          <h3>A varied vocabulary</h3>
+          <p>This word cloud presents the 94 words found in the 60 official film titles. No word is repeated, so all the words appear at about the same size. This shows that the titles draw on a varied vocabulary and not on a few popular words.</p>
+          <p>Although individual words do not recur, some linguistic patterns can be seen. Personal names appear in <i>Maheshinte</i>, <i>Jomonte</i> and <i>Prakashan</i>, while <i>Kammatipaadam</i> and <i>Guruvayoor</i> refer to places. The ending “-nte”, as in <i>Maheshinte</i> (Mahesh's) and <i>Ente</i> (my), expresses possession and connects people to events or to one another. Everyday speech is also present, as in <i>Nna Thaan Case Kodu</i>, where the English word “case” has become part of ordinary Malayalam.</p>
+          <p>Voyant treats every spelling as a separate word. It does not connect <i>Premam</i> and <i>Premalu</i>, although both refer to love. Close reading is therefore needed to find relationships the word cloud cannot show.</p>
+          <p class="finding-takeaway"><strong>Key finding</strong>The official titles show variety, not repetition. Their patterns lie in names, places, possessive forms and everyday speech.</p>
+        </div>
+        <figure class="analysis-figure">
+          <a href="./figure1.jpeg" target="_blank" rel="noopener noreferrer"><img src="./figure1.jpeg" alt="Voyant word cloud of the 94 words in 60 Malayalam film titles written in English letters"></a>
+          <figcaption>Figure 1. Word cloud of 60 Malayalam film titles in English letters (2015–2025), created with Voyant Tools.</figcaption>
+        </figure>
+      </article>
+
+      <article class="finding-block reverse">
+        <div class="finding-copy">
+          <p class="eyebrow">Figure 2 · English translations</p>
+          <h3>Shared meanings, different words</h3>
+          <p>The English translations contain 191 words, of which 134 are unique. Unlike the official titles, they show some repetition. The three most prominent words are <i>young</i>, <i>man</i> and <i>hunt</i>, each of which appears twice.</p>
+          <p><i>Young</i> and <i>man</i> come from <i>Oru Kuprasidha Payyan</i> (A Notorious Young Man) and <i>Malaikottai Vaaliban</i> (The Young Man from Malaikottai). <i>Hunt</i> comes from <i>Nayattu</i> (The Hunt) and <i>Narivetta</i> (The Jackal Hunt). In each pair, different Malayalam words become the same English word. Translation reveals a shared meaning, but it also hides the difference between words such as <i>payyan</i> and <i>vaaliban</i>.</p>
+          <div class="theme-word-table" role="table" aria-label="Possible themes suggested by words in the English translations">
+            <div class="theme-word-row table-head" role="row"><strong role="columnheader">Possible theme</strong><strong role="columnheader">Words in the translations</strong></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Love</strong><span role="cell">romance, romances, love's, heart, groom, engagement</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Family</strong><span role="cell">wife, sons, twin, older, family</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Violence</strong><span role="cell">hunt, revenge, blood, sacrifice, fights</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Law and justice</strong><span role="cell">case, eyewitness, stolen, truth</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Religion and belief</strong><span role="cell">gospel, sin, angel, chapel, temple</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Fear, mystery and memory</strong><span role="cell">dead, past, midnight, madness</span></div>
+            <div class="theme-word-row" role="row"><strong role="cell">Nature and everyday life</strong><span role="cell">river, grapevines, coconut, watermelon, holiday</span></div>
+          </div>
+          <p>These groups are based on the meanings of the words. A word may point to one theme while the film belongs to another: <i>Kappela</i> (The Chapel) has a religious title, but its main theme in this study is love.</p>
+          <p>The largest words do not represent the most common themes. Love is the main theme of 12 titles and family of 10, but each is expressed through many different words, so neither stands out in the word cloud. Word frequency and thematic reading therefore need to be considered together.</p>
+          <p class="finding-takeaway"><strong>Key finding</strong>The translations bring out meanings that the official titles keep hidden, but the main themes emerge from groups of related words, not from single repeated words.</p>
+        </div>
+        <figure class="analysis-figure">
+          <a href="./figure2.jpeg" target="_blank" rel="noopener noreferrer"><img src="./figure2.jpeg" alt="Voyant word cloud of the English translations, with young, man and hunt prominent"></a>
+          <figcaption>Figure 2. Word cloud of English translations of 60 Malayalam film titles (2015–2025). Common function words such as “the” and “of” are not shown. Created with Voyant Tools.</figcaption>
+        </figure>
+      </article>
+
+      <article class="finding-block" id="period-trends">
+        <div class="finding-copy">
+          <p class="eyebrow">Figure 3 · Trends</p>
+          <h3>Words across three periods</h3>
+          <p>The Trends graph compares how often a word appears in each period. <i>Young</i> and <i>man</i> appear together in 2015–2018 and 2023–2025, but not in 2019–2022. <i>Hunt</i> is absent from the first period and appears once in each of the next two, through <i>Nayattu</i> (2021) and <i>Narivetta</i> (2025). <i>Wife</i> and <i>watermelon</i> appear only in 2019–2022.</p>
+          <p>Each point above zero represents a single use of a word. The curves therefore show where words appear, not a steady rise or fall. No Trends graph is included for the official titles, because none of their words is repeated.</p>
+        </div>
+        <figure class="analysis-figure">
+          <a href="./figure3.jpeg" target="_blank" rel="noopener noreferrer"><img src="./figure3.jpeg" alt="Voyant Trends graph comparing young, man, hunt, wife and watermelon across three periods"></a>
+          <figcaption>Figure 3. Selected words in the English translations across three periods: 2015–2018, 2019–2022 and 2023–2025. Some lines overlap. Created with Voyant Tools.</figcaption>
+        </figure>
+      </article>
+
+      <div class="analysis-subheading">
+        <p class="eyebrow">D · Frequency and context analysis</p>
+        <h3>From counts to context</h3>
+      </div>
+      <article class="finding-block" id="term-frequency">
+        <div class="finding-copy">
+          <p class="eyebrow">Terms · Word frequency</p>
+          <h3>Which words repeat?</h3>
+          <p>This chart lists the 12 words that appear more than once in the English translations. “The” is the most frequent, with 36 uses, followed by “of” (7), “a” (6) and “my” (4). Only three content words are repeated: <i>hunt</i>, <i>man</i> and <i>young</i>, each used twice. In the official titles, all 94 words appear only once.</p>
+          <p>The most frequent words come largely from English grammar. Malayalam has no direct equivalent of “the”, so <i>Nayattu</i> becomes The Hunt and <i>Churuli</i> becomes The Spiral. In fact, 31 of the 60 translations begin with “The”. Much of the repetition is therefore produced by translation and is not a feature of the original titles. The low repetition of content words confirms that the titles use a varied vocabulary.</p>
+        </div>
+        <figure class="analysis-figure">
+          <a href="./figure4.jpg" target="_blank" rel="noopener noreferrer"><img src="./figure4.jpg" alt="Bar chart showing repeated words in English translations, led by the with 36 uses"></a>
+          <figcaption>Figure 4. Words used more than once in the English translations.</figcaption>
+        </figure>
+      </article>
+
+      <article class="finding-block reverse" id="contexts">
+        <div class="finding-copy">
+          <p class="eyebrow">Contexts · How words appear in titles</p>
+          <h3>Reading words in context</h3>
+          <p>The Contexts tool displays the words on either side of a chosen term. Voyant reads the titles as continuous text, so words from neighbouring titles also appear. The table separates the titles and adds the original Malayalam words.</p>
+          <p class="interpretation-label">Interpretation</p>
+          <p>The same English word can carry different meanings. In <i>Oru Kuprasidha Payyan</i>, the young man is defined by a bad reputation; in <i>Malaikottai Vaaliban</i>, he is a folk hero identified by his place. The two “hunt” titles are closer in meaning, as both present violence as pursuit. Context therefore shows what frequency alone cannot: how a word is used and what is lost when different Malayalam words share one translation.</p>
+        </div>
+        <div class="context-figures">
+          <figure class="analysis-figure">
+            <a href="./figure5.jpg" target="_blank" rel="noopener noreferrer"><img src="./figure5.jpg" alt="Voyant Contexts table showing English words surrounding young in two translated film titles"></a>
+            <figcaption>Figure 5. The word “young” in context in the English translations. Created with Voyant Tools.</figcaption>
+          </figure>
+          <figure class="analysis-figure interpretation-figure">
+            <a href="./interpretation.jpg" target="_blank" rel="noopener noreferrer"><img src="./interpretation.jpg" alt="Comparison table showing young man and hunt in original titles, English translations and Malayalam words"></a>
+            <figcaption>Interpretation table: the same English words can represent different Malayalam words and title contexts.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <div class="analysis-subheading">
+        <p class="eyebrow">Comparative charts</p>
+        <h3>Themes and title types across time</h3>
+      </div>
+      <article class="finding-block" id="theme-comparison">
+        <div class="finding-copy">
+          <p class="eyebrow">Figure 6 · Comparative chart: themes</p>
+          <h3>Themes across the three periods</h3>
+          <p>This chart compares the main theme of each title, with 20 titles in every period. Love leads in 2015–2018 (6 titles), as in <i>Premam</i> and <i>Mayaanadhi</i; violence leads in 2019–2022 (5), as in <i>Kuruthi</i> and <i>Thallumaala</i>; and family leads in 2023–2025 (5), as in <i>Ullozhukku</i> and <i>Narayaneente Moonnaanmakkal</i>.</p>
+          <p>Love becomes less common across the three periods, while violence and fear are more visible after 2018. Family falls and then returns, often through secrets, grief or conflict, as in <i>Ullozhukku</i> and <i>Vyasanasametham Bandhumithradhikal</i>. Within this selection, the titles move from romance towards more troubled social and family worlds.</p>
+          <p class="finding-takeaway"><strong>Key finding</strong>In this selection, the leading theme moves from love to violence to family. Because each period has only 20 titles, this describes the dataset and not Malayalam cinema as a whole.</p>
+        </div>
+        <div class="figure-stack">
+          <figure class="analysis-figure">
+            <a href="./figure6.jpg" target="_blank" rel="noopener noreferrer"><img src="./figure6.jpg" alt="Grouped bar chart comparing nine main themes across 2015–2018, 2019–2022 and 2023–2025"></a>
+            <figcaption>Figure 6. Main themes across the three periods.</figcaption>
+          </figure>
+          <figure class="analysis-figure">
+            <a href="./themes.jpg" target="_blank" rel="noopener noreferrer"><img src="./themes.jpg" alt="Table of counts for each main theme in each period and across the full dataset"></a>
+            <figcaption>Theme-count table for the 60 titles, with 20 titles in each period.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="finding-block reverse" id="title-type-comparison">
+        <div class="finding-copy">
+          <p class="eyebrow">Figure 7 · Comparative chart: title types</p>
+          <h3>How title forms change</h3>
+          <p>Single-word titles are the most common type in every period, rising from 10 to 11 to 14. Personal-name titles fall from 5 in the first period to none in the second and 1 in the third. Five titles in the first period are built around a personal name, such as <i>Maheshinte Prathikaaram</i>; there are none in the second period and one in the third. The titles in this selection become shorter and less focused on named individuals. Words such as <i>Aattam</i> (The Performance) and <i>Iratta</i> (The Twin) suggest an idea without explaining it.</p>
+          <p>As this is a curated selection, in which some single-word titles were replaced and name-only titles were left out, the pattern describes these 60 titles and not Malayalam cinema as a whole.</p>
+        </div>
+        <figure class="analysis-figure">
+          <a href="./figure7.jpg" target="_blank" rel="noopener noreferrer"><img src="./figure7.jpg" alt="Grouped bar chart comparing single-word, phrase, personal-name, everyday-speech and mixed-English titles across three periods"></a>
+          <figcaption>Figure 7. Types of title across the three periods.</figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <section id="limitations" class="limitations-section">
+      <div>
+        <p class="eyebrow">05 · Scope</p>
+        <h2>Limitations</h2>
+      </div>
+      <div>
+        <p>This is a curated selection, so the findings describe these 60 titles and not Malayalam cinema as a whole. Because the titles are short and few words repeat, small differences in frequency should be read with caution.</p>
+        <p class="limitation-note">The dataset is a focused sample—not a census of Malayalam cinema.</p>
+      </div>
+    </section>
+
+    <section id="corpus" class="corpus-section">
+      <div class="section-heading corpus-heading">
+        <div><p class="eyebrow">The records</p><h2>Browse the corpus</h2></div>
+        <div class="results-count"><strong id="resultCount">60</strong> records</div>
+      </div>
+
+      <div class="filters">
+        <label class="search-wrap">
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Title, translation or theme" autocomplete="off">
+        </label>
+        <label><span>Period</span><select id="periodFilter"><option value="">All periods</option><option>2015–2018</option><option>2019–2022</option><option>2023–2025</select></label>
+        <label><span>Theme</span><select id="themeFilter"><option value="">All themes</option></select></label>
+        <label><span>Title type</span><select id="typeFilter"><option value="">All types</option></select></label>
+        <button id="clearFilters" class="clear-button">Clear</button>
+      </div>
+
+      <div id="titleGrid" class="title-grid"></div>
+      <div class="pagination">
+        <button id="prevPage" class="page-button" aria-label="Previous page">←</button>
+        <div id="pageNumbers"></div>
+        <button id="nextPage" class="page-button" aria-label="Next page">→</button>
+      </div>
+    </section>
+
+    <section id="media-archive" class="media-archive-section">
+      <div>
+        <p class="eyebrow">Media archive</p>
+        <h2>Your film-title collection</h2>
+      </div>
+      <div>
+        <p>Browse the project dataset in the shared spreadsheet, or open the Excel workbook for the full set of title records.</p>
+        <div class="archive-links">
+          <a href="https://docs.google.com/spreadsheets/d/144alJClCcy6cGG9gI1mRbchTf0taDtPQ/edit?usp=sharing&amp;ouid=105462870022375496783&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Open the Google Sheets dataset ↗</a>
+          <a href="./Malayalam_Film_Titles_DHCI_Dataset_FINAL_v11.xlsx" target="_blank" rel="noopener noreferrer">Open the Excel dataset ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tools" class="tools-section">
+      <header class="findings-heading">
+        <p class="eyebrow">07 · Process</p>
+        <h2>Tools &amp; methodologies</h2>
+        <p>This project combines digital text analysis with close reading. Digital tools helped organise the titles, find patterns and present the results, while the interpretation draws on Film Studies.</p>
+      </header>
+      <div class="tools-grid">
+        <article><p class="eyebrow">Dataset</p><h3>Microsoft Excel</h3><p>I used Microsoft Excel to build a dataset of 60 film titles. Each entry records the Malayalam title, its form in English letters, its English translation, release year, period, theme, title type and source. I used one standard spelling for each word to keep the data consistent.</p></article>
+        <article><p class="eyebrow">Text analysis</p><h3>Voyant Tools</h3><p>Voyant Tools is a free, web-based text analysis environment developed by Stéfan Sinclair and Geoffrey Rockwell. I uploaded the official titles and the English translations as two separate collections, each divided into three periods. Cirrus created the word clouds, Terms listed word frequencies, Trends compared the periods, and Contexts showed how words are used in the titles.</p></article>
+        <article><p class="eyebrow">Visualisation</p><h3>Comparative charts</h3><p>Voyant counts words but does not identify themes. I therefore used bar charts, prepared from the dataset with AI assistance, to compare word frequency, main themes and title types.</p></article>
+        <article><p class="eyebrow">Publishing</p><h3>Vercel, GitHub &amp; Google Sites</h3><p>The project notes list Vercel and GitHub, and state that Google Sites was used to publish and manage the project. Google Sites brings the background, visualisations, interpretation and references together in one freely accessible place.</p></article>
+        <article><p class="eyebrow">Reflection</p><h3>Strengths and limitations</h3><p>The tools made it easy to compare 60 titles and notice patterns that are difficult to see by reading alone. However, they cannot recognise wordplay, cultural references or links between related words. Voyant, for example, treats <i>Premam</i> and <i>Premalu</i> as unrelated, although both refer to love. The digital results were therefore always read alongside the titles themselves.</p></article>
+      </div>
+    </section>
+
+    <section id="credits" class="credits-section">
+      <div>
+        <p class="eyebrow">08 · Sources &amp; thanks</p>
+        <h2>References, credits &amp; acknowledgements</h2>
+      </div>
+      <div class="credits-content">
+        <article>
+          <h3>Sources for film titles and release years</h3>
+          <p>Film titles and release years were checked mainly on English and Malayalam Wikipedia. <i>Narayaneente Moonnaanmakkal</i> was checked on TheTVDB. The Malayalam spellings of five titles added in the final revision were checked on film databases and Malayalam news sites. The source link for each film is given in the project dataset.</p>
+        </article>
+        <article>
+          <h3>Translations</h3>
+          <p>The English translations were prepared for this project from the meanings of the Malayalam titles. AI tools were used to assist with draft wording. The final translations and interpretations are my own.</p>
+        </article>
+        <article>
+          <h3>Software and tools</h3>
+          <ul>
+            <li>Voyant Tools: Sinclair, Stéfan, and Geoffrey Rockwell. <i>Voyant Tools</i>. 2016, <a href="https://voyant-tools.org/" target="_blank" rel="noopener noreferrer">voyant-tools.org</a>. Used for text analysis and Figures 1, 2, 3 and 5.</li>
+            <li>Microsoft Excel: used to organise the dataset.</li>
+            <li>Google Sites: used to publish the website.</li>
+            <li>AI tools: used to assist with draft wording, website text and the charts in Figures 4, 6 and 7.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Image and poster credits</h3>
+          <p>Film posters: © their respective producers and distributors, shown here for academic purposes.</p>
+          <p>Figures 1, 2, 3 and 5: created with Voyant Tools. Figures 4, 6 and 7: prepared from the project dataset.</p>
+        </article>
+        <article>
+          <h3>Acknowledgements</h3>
+          <p>I sincerely thank Soumik Paul, a B.Tech ECE student at VIT-AP University, for his support and assistance with this project.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="brand footer-brand"><span class="brand-mark">DH</span><span>Digital Humanities<br><strong>Corpus Initiative</strong></span></div>
+    <a class="source-workbook-link" href="./Malayalam_Film_Titles_DHCI_Dataset_FINAL_v11.xlsx" target="_blank" rel="noopener noreferrer">Open source workbook ↗</a>
+    <p>Malayalam Film Titles Dataset · v11</p>
+  </footer>
+
+  <dialog id="recordDialog">
+    <button id="closeDialog" class="dialog-close" aria-label="Close record">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="data.js?v=11"></script>
+  <script src="app.js"></script>
+</body>
+</html>
